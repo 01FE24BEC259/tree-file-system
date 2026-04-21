@@ -1,0 +1,23 @@
+Scenario:-
+    A tree is used in a file directory system to organize files and folders. The main folder is the root, and subfolders/files are child nodes. It helps in easy storage and searching. Humanity needed a map for its clutter.
+
+Justification
+Tree is suitable because:
+1. Hierarchical Structure
+        Files are naturally arranged in parent-child relationships.
+2. Fast Searching
+        A file can be located by traversing folders.
+3. Easy Insertion/Deletion
+        New files or folders can be added under any directory.
+4. Efficient Representation
+        One root with multiple branches. Like bureaucracy, but useful.
+
+Algorithm:
+1.Start from root node.
+2.Check if current node contains target file.
+3.If found, return success.
+4.Otherwise recursively search child nodes.
+5.If no child contains file, return failure.
+
+Time Complexity of the Code
+Overall Time Complexity: O(n) where n is the number of nodes in the tree.
